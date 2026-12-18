@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aufar Rizkullah B — Web Dev & Data Analyst</title>
+  <meta name="description" content="Portfolio of interface design, web experiments, and data projects.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#hero">Jump to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">Au</span>
+        <span class="brand-name">Aufar Rizkullah</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-pressed="false">
+          <span aria-hidden="true" id="theme-icon">◐</span>
+          <span class="sr-only">Switch to dark / light mode</span>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false"
+          aria-controls="site-nav">
+          <span aria-hidden="true">☰</span>
+          <span class="sr-only">Open menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="hero wrap">
+      <p class="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        Open to freelance projects and collaborations
+      </p>
+
+      <h1 class="hero-title">
+        Hey, I'm Aufar Rizkullah B.<br>
+      </h1>
+
+      <p class="hero-lead">
+        A UI/UX designer who also writes code and works with data. I spend my days
+        smoothing out user flows in Figma, then checking with Python and frontend work
+        how those flows actually hold up when people use them.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="#contact">Contact me</a>
+      </div>
+
+      <dl class="hero-facts">
+        <div>
+          <dt>Based in</dt>
+          <dd>Jakarta, Indonesia</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Design system &amp; product analytics</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section wrap">
+      <h2 class="section-title">About me</h2>
+
+      <div class="about-grid">
+        <figure class="portrait" id="portrait">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <div class="portrait-card">
+            <img src="profile-photo.jpeg" alt="Profile photo of Aufar Rizkullah" width="640" height="640">
+            <div class="portrait-glare" aria-hidden="true"></div>
+            <div class="portrait-hud" aria-hidden="true">
+              <span class="hud-corner top-left"></span>
+              <span class="hud-corner top-right"></span>
+              <span class="hud-corner bottom-left"></span>
+              <span class="hud-corner bottom-right"></span>
+              <span class="hud-tag">2026</span>
+            </div>
+          </div>
+        </figure>
+
+        <div class="about-body">
+          <p class="lead">
+            I'm a final-year IT student focused on web and UI work. Through my HCI and software engineering courses I've
+            designed interfaces in Figma, built pages with HTML/CSS/JS, and led the UI side of a team project last
+            semester.
+          </p>
+          <p>
+            Right now I'm building a company profile site for a local car workshop &mdash; my first end-to-end public
+            build, going from structure to launch on my own.
+          </p>
+          <p>
+            Comfortable with Figma, the front-end basics, Google Workspace, and Canva. Picking up WordPress, Google
+            Analytics, and SEO as I go.
+          </p>
+
+          <ul class="about-list">
+            <li>
+              <strong>Currently learning</strong>
+              <span>Data Analytics.</span>
+            </li>
+            <li>
+              <strong>How I work</strong>
+              <span>Quick research, fast prototype, user testing, then polish.</span>
+            </li>
+            <li>
+              <strong>Always up to chat about</strong>
+              <span>Side web projects, niche datasets, and minimalist typography.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section wrap">
+      <h2 class="section-title">What I use day to day</h2>
+
+      <ul class="skill-grid">
+        <li class="skill">
+          <div class="skill-icon">
+            <img src="icons/html.svg" alt="HTML logo" width="48" height="48" loading="lazy">
+          </div>
+          <h3>HTML</h3>
+        </li>
+        <li class="skill">
+          <div class="skill-icon">
+            <img src="icons/css.svg" alt="CSS logo" width="48" height="48" loading="lazy">
+          </div>
+          <h3>CSS</h3>
+        </li>
+        <li class="skill">
+          <div class="skill-icon">
+            <img src="icons/javascript.svg" alt="JavaScript logo" width="48" height="48" loading="lazy">
+          </div>
+          <h3>JavaScript</h3>
+        </li>
+        <li class="skill">
+          <div class="skill-icon">
+            <img src="icons/python.svg" alt="Python logo" width="48" height="48" loading="lazy">
+          </div>
+          <h3>Python</h3>
+        </li>
+        <li class="skill">
+          <div class="skill-icon">
+            <img src="icons/postgresql.svg" alt="PostgreSQL logo" width="48" height="48" loading="lazy">
+          </div>
+          <h3>SQL</h3>
+        </li>
+      </ul>
+
+      <div class="tools">
+        <h3 class="tools-title">Supporting tools</h3>
+        <ul class="tool-list">
+          <li><b>Figma</b><span>Design systems, auto layout, prototypes</span></li>
+          <li><b>Git &amp; GitHub</b><span>Version control and automated deploys</span></li>
+          <li><b>VS Code</b><span>Daily editor</span></li>
+          <li><b>CapCut</b><span>Short video and motion</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section wrap">
+      <div class="section-head">
+        <h2 class="section-title">Selected projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="chip is-active" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="design">Design</button>
+          <button type="button" class="chip" data-filter="data">Data</button>
+          <button type="button" class="chip" data-filter="web">Web</button>
+        </div>
+      </div>
+
+      <ul class="project-grid" id="project-grid">
+        <li class="project" data-category="data">
+          <h3><a href="https://github.com/owen-figo/Tire-Condition-Classification-Using-Deep-Learning-CNN-"
+              target="_blank" rel="noopener">Tire condition classification using CNN ↗</a></h3>
+          <p>Collaborated with my teammate to train a deep learning CNN model that classifies tire conditions (Flat,
+            Full, No-Tire) with 90% validation accuracy, deployed as an interactive Streamlit app.</p>
+          <ul class="meta">
+            <li>Python</li>
+            <li>TensorFlow</li>
+            <li>Streamlit</li>
+            <li>Team Project</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p class="empty" id="project-empty" hidden>No projects in this category yet.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section wrap">
+      <h2 class="section-title">Let's chat</h2>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Send a message</h3>
+          <p>A short note about your project is enough to start. I usually reply within one working day.</p>
+          <button type="button" class="btn btn-solid" id="copy-email" data-email="aufarrizkullahb@gmail.com">
+            Copy aufarrizkullahb@gmail.com
+          </button>
+        </div>
+
+        <div class="card">
+          <h3>Curriculum Vitae</h3>
+          <p>2026 version. Includes education, technical skills, research, and project experience.</p>
+          <a class="btn btn-ghost" href="cv-aufar-rizkullah.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)
+            ↗</a>
+        </div>
+      </div>
+
+      <ul class="socials">
+        <li><a href="https://www.linkedin.com/in/aufar-r-2b6659284/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/howfar123" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com/aufxxr/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Aufar Rizkullah B. Made with HTML, CSS, and JavaScript.</p>
+      <a href="#hero">Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
